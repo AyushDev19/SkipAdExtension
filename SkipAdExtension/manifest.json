@@ -1,0 +1,18 @@
+{
+    "manifest_version": 2,
+    "name": "YouTube Ad Skipper",
+    "version": "1.0",
+    "description": "Skip YouTube ads with ease",
+    "permissions": ["activeTab"],
+    "browser_action": {
+      "default_popup": "popup/popup.html"
+    },
+    "content_scripts": [
+      {
+        "matches": ["https://www.youtube.com/*"],
+        "js": ["content/content.js"],
+        "run_at": "document_idle"
+      }
+    ]
+  }
+  
